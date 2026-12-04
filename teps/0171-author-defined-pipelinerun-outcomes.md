@@ -37,7 +37,7 @@ flowchart LR
     A["Author chooses policy"] --> T["Task emits outcome"]
     T --> C["Pipeline controller validates"]
     C --> S["PipelineRun status"]
-    S --> P["PaC: provider check"]
+    S --> P["Consumer/Reporter: provider check"]
     S --> U["CLI / dashboard"]
 ```
 
